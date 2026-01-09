@@ -1,0 +1,7 @@
+{
+  "name": "Springfieldify",
+  "description": "Transform your selfies into Simpsons-style characters using Gemini AI.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
